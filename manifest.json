@@ -1,0 +1,12 @@
+{
+  "name": "忆刻 · 复习排程",
+  "short_name": "忆刻",
+  "description": "用遗忘曲线把复习排进日历，来不及就告诉你放弃哪些。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#2f6fed",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
